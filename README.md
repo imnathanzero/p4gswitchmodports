@@ -29,3 +29,12 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`Textures/P4 Animation Portraits/p4g-p4a-portraits-switch.zip`](Textures/P4%20Animation%20Portraits/p4g-p4a-portraits-switch.zip)
 - **What it does:** Replaces the party member battle and camp portraits with artwork from *Persona 4 The Animation* (upscaled 128×128 → 256×256 and re-encoded into Switch TMX0 in place).
 
+### Colorful Skills+ (Red Mudo)
+- **Original Authors:** Pixelguin, rudiger_gb
+- **PC Source:** https://gamebanana.com/mods/55650
+- **Vita Port:** https://github.com/ARandomGuy231/p4gvitamodports
+- **Type:** `data_e.cpk` `init_free.bin` overlay (`data_e/init_free/init/camp.arc`)
+- **Download:** [`UI/Colorful Skills+/p4g-colorful-skills-red-mudo-switch.zip`](UI/Colorful%20Skills+/p4g-colorful-skills-red-mudo-switch.zip)
+- **What it does:** Colors the Persona skill and inventory item icons (Red Mudo variant) by upscaling the Vita `c_main01x2.spr` icon atlas (512×512 → 1024×1024 RGBA) inside Switch `init/camp.arc` without replacing the full `init_free.bin`.
+
+
