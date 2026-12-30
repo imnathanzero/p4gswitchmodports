@@ -74,4 +74,16 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`QoL/Keep Inventory in NG+/p4g-keep-inventory-ngplus-switch.zip`](QoL/Keep%20Inventory%20in%20NG+/p4g-keep-inventory-ngplus-switch.zip)
 - **What it does:** Prevents your inventory from being cleared when creating a NG+ save file by skipping the `SetItemNum(i, 0)` loop (`0..0x9FF`) inside the NG+ clear-data transition (`0x2B19A0`), paired with the NG+ scheduler scripts. Must be enabled before beating the game to preserve items.
 
+### Rise Persona Stat Fix
+- **PC Source:** https://gamebanana.com/mods/695493
+- **Type:** `data_e.cpk` `init_free.bin` overlay (`data_e/init_free/battle/PERSONA.TBL`)
+- **Download:** [`QoL/Rise Persona Stat Fix/p4g-rise-stat-fix-switch.zip`](QoL/Rise%20Persona%20Stat%20Fix/p4g-rise-stat-fix-switch.zip)
+- **What it does:** Fixes Rise's evolved Persona stats resetting to 2 after maxing her Social Link (exact `41,504` B `PERSONA.TBL` match).
+
+### Restored Aika Bait Events
+- **PC Source:** https://gamebanana.com/mods/688013
+- **Type:** `data_e.cpk` overlay (`data_e/event_data/script/E860_065A.bf`)
+- **Download:** [`QoL/Restored Aika Bait Events/p4g-aika-bait-events-switch.zip`](QoL/Restored%20Aika%20Bait%20Events/p4g-aika-bait-events-switch.zip)
+- **What it does:** Restores Aiya's unused/cut daughter delivery bait events.
+
 
