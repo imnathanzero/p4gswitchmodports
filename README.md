@@ -13,6 +13,13 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`ExeFS/P4 Opening Movie/p4g-opening-movie-switch.zip`](ExeFS/P4%20Opening%20Movie/p4g-opening-movie-switch.zip)
 - **What it does:** Replaces the *Shadow World* opening movie (`0x2B` / `P4CTOP3_E`) with *Pursuing My True Self* (`0x15` / `P4CTOP1`) from the original Persona 4.
 
+### Constant Music Volume During Dialogue
+- **Original Author:** INSBDominator
+- **PC Source:** https://gamebanana.com/mods/758955
+- **Type:** ExeFS patch (`.pchtxt`)
+- **Download:** [`ExeFS/Constant Music Volume During Dialogue/p4g-no-music-ducking-switch.zip`](ExeFS/Constant%20Music%20Volume%20During%20Dialogue/p4g-no-music-ducking-switch.zip)
+- **What it does:** Stops the game from lowering (ducking) background music volume during voiced dialogue.
+
 ### 'Damn that's crazy bro but did I ask' Title Screen
 - **Original Author:** SimonFoxcoon
 - **PC Source:** https://gamebanana.com/mods/9650

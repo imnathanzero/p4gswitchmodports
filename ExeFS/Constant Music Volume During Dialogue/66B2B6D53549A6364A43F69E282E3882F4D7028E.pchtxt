@@ -1,0 +1,12 @@
+@nsobid-66B2B6D53549A6364A43F69E282E3882F4D7028E
+
+# Constant Music Volume During Dialogue (Switch USA v1.0.2)
+# Ported from P4G.NoMusicDucking (by INSBDominator)
+
+@flag offset_shift 0x100
+
+@enabled
+003A3768 2040201E // fmov s0, s1 (was fmul s0, s1, s0: keep BGM at 100% base volume)
+001259E8 1F2003D5 // nop (was bl SetBgmDuckVolume(0.3f))
+0014206C 1F2003D5 // nop (was bl SetBgmDuckVolume fade down)
+@stop
