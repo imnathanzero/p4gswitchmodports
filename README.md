@@ -22,19 +22,17 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **What it does:** Replaces *Press Any Button* / *Persona 4 Golden* title text with *Damn that's crazy bro* and the P4G logo with *But Did I ask?* (re-encoded from Vita 4bpp/8bpp swizzled TMX to Switch 32-bit RGBA TMX).
 
 ### P4 The Animation Portraits
-- **Original Author:** hellkrai
-- **PC Source:** https://gamebanana.com/mods/34010
-- **Vita Port:** https://github.com/ARandomGuy231/p4gvitamodports
+- **Original Author:** hellkrai (64-bit update from GameBanana 542158)
+- **PC Source:** https://gamebanana.com/mods/542158
 - **Type:** RomFS / `data_e.cpk` overlay (`battle/panel/btlpanel.bin`, `battle/panel/btlpnlop.bin`, `camp/party/party.bin`)
-- **Download:** [`Textures/P4 Animation Portraits/p4g-p4a-portraits-switch.zip`](Textures/P4%20Animation%20Portraits/p4g-p4a-portraits-switch.zip)
-- **What it does:** Replaces the party member battle and camp portraits with artwork from *Persona 4 The Animation* (upscaled 128×128 → 256×256 and re-encoded into Switch TMX0 in place).
+- **Download:** [`Textures/P4 Animation Portraits/p4g-p4a-portraits-hd-switch.zip`](Textures/P4%20Animation%20Portraits/p4g-p4a-portraits-hd-switch.zip)
+- **What it does:** Replaces the party member battle and camp portraits with HD artwork from *Persona 4 The Animation* (native PC 64-bit `.spr` files packed into Switch archives).
 
-### Colorful Skills+ (Red Mudo)
+### Colorful Skills+ (P4G Style)
 - **Original Authors:** Pixelguin, rudiger_gb
 - **PC Source:** https://gamebanana.com/mods/55650
-- **Vita Port:** https://github.com/ARandomGuy231/p4gvitamodports
 - **Type:** `data_e.cpk` `init_free.bin` overlay (`data_e/init_free/init/camp.arc`)
-- **Download:** [`UI/Colorful Skills+/p4g-colorful-skills-red-mudo-switch.zip`](UI/Colorful%20Skills+/p4g-colorful-skills-red-mudo-switch.zip)
-- **What it does:** Colors the Persona skill and inventory item icons (Red Mudo variant) by upscaling the Vita `c_main01x2.spr` icon atlas (512×512 → 1024×1024 RGBA) inside Switch `init/camp.arc` without replacing the full `init_free.bin`.
+- **Download:** [`UI/Colorful Skills+/p4g-colorful-skills-p4g-switch.zip`](UI/Colorful%20Skills+/p4g-colorful-skills-p4g-switch.zip)
+- **What it does:** Colors the Persona skill and inventory item icons (P4G Style v4.0.1) using the exact-size PC 64-bit `c_main01x2.spr` inside Switch `init/camp.arc` without replacing the full `init_free.bin`.
 
 
