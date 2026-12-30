@@ -68,4 +68,10 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`Models/Igor Blinks/p4g-igor-blinks-switch.zip`](Models/Igor%20Blinks/p4g-igor-blinks-switch.zip)
 - **What it does:** Makes Igor's Velvet Room model blink like everyone else's.
 
+### Keep Inventory in NG+
+- **PC Source:** https://gamebanana.com/mods/702870
+- **Type:** ExeFS patch (`.pchtxt`) + `data.cpk` overlay (`data/scheduler/scheduler_03.bf`, `scheduler_04.bf`)
+- **Download:** [`QoL/Keep Inventory in NG+/p4g-keep-inventory-ngplus-switch.zip`](QoL/Keep%20Inventory%20in%20NG+/p4g-keep-inventory-ngplus-switch.zip)
+- **What it does:** Prevents your inventory from being cleared when creating a NG+ save file by skipping the `SetItemNum(i, 0)` loop (`0..0x9FF`) inside the NG+ clear-data transition (`0x2B19A0`), paired with the NG+ scheduler scripts. Must be enabled before beating the game to preserve items.
+
 

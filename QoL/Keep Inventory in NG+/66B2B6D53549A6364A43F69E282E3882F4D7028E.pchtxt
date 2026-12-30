@@ -1,0 +1,11 @@
+@nsobid-66B2B6D53549A6364A43F69E282E3882F4D7028E
+
+# Keep Inventory in NG+ (Switch USA v1.0.2)
+# Ported from NGPlusInventory.expatch (https://gamebanana.com/mods/702870)
+# Skips SetItemNum(i, 0) loop (0..0x9FF) inside NG+ clear-data transition (func 0x2B17B0)
+
+@flag offset_shift 0x100
+
+@enabled
+002B19A0 1F2003D5 // nop (was bl SetItemNum(i, 0))
+@stop
