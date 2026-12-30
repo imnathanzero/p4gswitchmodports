@@ -92,4 +92,28 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`QoL/Party AI Fixes/p4g-party-ai-fixes-switch.zip`](QoL/Party%20AI%20Fixes/p4g-party-ai-fixes-switch.zip)
 - **What it does:** Replaces the embedded `friend.bf` AI script (`seg[9]`) inside Switch `battle/AICALC.TBL` to remove RNG checks and improve AI party member tactics (inspired by P3FES).
 
+### Final Boss Skill Bugfix
+- **PC Source:** https://gamebanana.com/mods/596563
+- **Type:** `data_e.cpk` `init_free.bin` overlay (`data_e/init_free/battle/SKILL.TBL`)
+- **Download:** [`QoL/Final Boss Skill Bugfix/p4g-final-boss-skill-fix-switch.zip`](QoL/Final%20Boss%20Skill%20Bugfix/p4g-final-boss-skill-fix-switch.zip)
+- **What it does:** Fixes the final boss's *Fury of Yasogami* skill bug (exact `22,048` B `SKILL.TBL` match).
+
+### "Welcome Home" fix
+- **PC Source:** https://gamebanana.com/mods/528490
+- **Type:** `data.cpk` overlay (`data/field/pack/fd007_002.arc`)
+- **Download:** [`QoL/Welcome Home fix/p4g-welcome-home-fix-switch.zip`](QoL/Welcome%20Home%20fix/p4g-welcome-home-fix-switch.zip)
+- **What it does:** Matches Dojima residence "welcome home" text boxes to their voice lines (`f007.bf` packed into `fd007_002.arc`).
+
+### Better Expressions for Battle Prompts
+- **PC Source:** https://gamebanana.com/mods/627177
+- **Type:** `data.cpk` overlay (`data/tex2/battle/cutin/syoudaku/...`, 24 `.dds` files)
+- **Download:** [`Textures/Better Expressions for Battle Prompts/p4g-better-battle-prompts-switch.zip`](Textures/Better%20Expressions%20for%20Battle%20Prompts/p4g-better-battle-prompts-switch.zip)
+- **What it does:** Replaces the All-Out Attack and follow-up attack prompt bustups with more expressive portraits.
+
+### P5 Like Fast Forward
+- **PC Source:** https://gamebanana.com/mods/684288
+- **Type:** ExeFS patch (`.pchtxt`)
+- **Download:** [`ExeFS/P5 Like Fast Forward/p4g-p5-fast-forward-switch.zip`](ExeFS/P5%20Like%20Fast%20Forward/p4g-p5-fast-forward-switch.zip)
+- **What it does:** Keeps background music playing during cutscene fast-forward (`0x141F48` -> `nop`) and silences the VHS fast-forward sound effect (`0x141F50` -> `nop`).
+
 

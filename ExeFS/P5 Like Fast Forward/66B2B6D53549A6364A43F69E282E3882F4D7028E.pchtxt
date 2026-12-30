@@ -1,0 +1,12 @@
+@nsobid-66B2B6D53549A6364A43F69E282E3882F4D7028E
+
+# P5 Like Fast Forward (Switch USA v1.0.2)
+# Ported from FastForwardMusic.expatch + 851.hca removal (https://gamebanana.com/mods/684288)
+# Keeps BGM playing during fast-forward and silences the VHS fast-forward SFX (2001)
+
+@flag offset_shift 0x100
+
+@enabled
+00141F48 1F2003D5 // nop (was str wzr, [x20, #212] - keeps BGM active)
+00141F50 1F2003D5 // nop (was bl PlaySfx(2, 2001) - removes VHS fast-forward SFX)
+@stop
