@@ -2,6 +2,9 @@
 
 A repository of Persona 4 Golden PC mods ported to Nintendo Switch (USA v1.0.2, Title ID `010062B01525C000`, `main` Build ID `66B2B6D53549A6364A43F69E282E3882F4D7028E`).
 
+> [!WARNING]
+> These Switch ports were created with the assistance of AI/LLM tools. While basic checks and conversions were performed, minor issues or untested edge cases may remain. Back up your saves before use.
+
 Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_patches/`), and Switch emulators that support `.pchtxt` ExeFS patches.
 
 ## Ported Mods
