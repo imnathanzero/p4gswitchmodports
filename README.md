@@ -51,4 +51,11 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`UI/Ultimate Cheat Sheet/p4g-ultimate-cheat-sheet-switch.zip`](UI/Ultimate%20Cheat%20Sheet/p4g-ultimate-cheat-sheet-switch.zip)
 - **What it does:** Combines inline hints for Social Link dialogue choices, classroom/exam answers, and cooking choices into a single pack.
 
+### Igor Blinks
+- **Original Author:** rudiger_gb
+- **PC Source (64-bit):** https://gamebanana.com/mods/465344 (updated from https://gamebanana.com/mods/250286)
+- **Type:** `data.cpk` overlay (`data/model/npc2/n4951_0.AMD`)
+- **Download:** [`Models/Igor Blinks/p4g-igor-blinks-switch.zip`](Models/Igor%20Blinks/p4g-igor-blinks-switch.zip)
+- **What it does:** Makes Igor's Velvet Room model blink like everyone else's.
+
 
