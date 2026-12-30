@@ -35,4 +35,11 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`UI/Colorful Skills+/p4g-colorful-skills-p4g-switch.zip`](UI/Colorful%20Skills+/p4g-colorful-skills-p4g-switch.zip)
 - **What it does:** Colors the Persona skill and inventory item icons (P4G Style v4.0.1) using the exact-size PC 64-bit `c_main01x2.spr` inside Switch `init/camp.arc` without replacing the full `init_free.bin`.
 
+### Detailed Descriptions
+- **Original Author:** rudiger_gb
+- **PC Source:** https://gamebanana.com/mods/447992
+- **Type:** `data_e.cpk` overlay (`data_e/init.bin`)
+- **Download:** [`UI/Detailed Descriptions/p4g-detailed-descriptions-switch.zip`](UI/Detailed%20Descriptions/p4g-detailed-descriptions-switch.zip)
+- **What it does:** Replaces vague/inaccurate skill, item, skill card, quest, and Social Link descriptions with clear, accurate ones (6 `.bmd` files packed into Switch `data_e/init.bin`).
+
 
