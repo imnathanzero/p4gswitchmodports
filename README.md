@@ -86,4 +86,10 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`QoL/Restored Aika Bait Events/p4g-aika-bait-events-switch.zip`](QoL/Restored%20Aika%20Bait%20Events/p4g-aika-bait-events-switch.zip)
 - **What it does:** Restores Aiya's unused/cut daughter delivery bait events.
 
+### Party AI Fixes
+- **PC Source:** https://gamebanana.com/mods/536102
+- **Type:** `data_e.cpk` `init_free.bin` overlay (`data_e/init_free/battle/AICALC.TBL`)
+- **Download:** [`QoL/Party AI Fixes/p4g-party-ai-fixes-switch.zip`](QoL/Party%20AI%20Fixes/p4g-party-ai-fixes-switch.zip)
+- **What it does:** Replaces the embedded `friend.bf` AI script (`seg[9]`) inside Switch `battle/AICALC.TBL` to remove RNG checks and improve AI party member tactics (inspired by P3FES).
+
 
