@@ -42,4 +42,13 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Download:** [`UI/Detailed Descriptions/p4g-detailed-descriptions-switch.zip`](UI/Detailed%20Descriptions/p4g-detailed-descriptions-switch.zip)
 - **What it does:** Replaces vague/inaccurate skill, item, skill card, quest, and Social Link descriptions with clear, accurate ones (6 `.bmd` files packed into Switch `data_e/init.bin`).
 
+### Ultimate Cheat Sheet
+- **Includes (PC 64-bit):**
+  - Social Link Cheat Sheet 64 (v1.0.1): https://gamebanana.com/mods/427555
+  - Classroom Cheat Sheet 64 (v1.0.2): https://gamebanana.com/mods/427649
+  - Cooking Cheat Sheet 64 (v1.0.1): https://gamebanana.com/mods/427658
+- **Type:** `data_e.cpk` overlay (`data_e/...`, 174 files, zero overlaps)
+- **Download:** [`UI/Ultimate Cheat Sheet/p4g-ultimate-cheat-sheet-switch.zip`](UI/Ultimate%20Cheat%20Sheet/p4g-ultimate-cheat-sheet-switch.zip)
+- **What it does:** Combines inline hints for Social Link dialogue choices, classroom/exam answers, and cooking choices into a single pack.
+
 
