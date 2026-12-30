@@ -20,3 +20,12 @@ Compatible with **GoldenRecomp** (`mods/`), **Atmosphère** (`atmosphere/exefs_p
 - **Type:** RomFS / `data_e.cpk` overlay (`data_e/title/title.bin`)
 - **Download:** [`Textures/'Damn that's crazy bro but did I ask' Title Screen/p4g-did-i-ask-title-switch.zip`](Textures/'Damn%20that's%20crazy%20bro%20but%20did%20I%20ask'%20Title%20Screen/p4g-did-i-ask-title-switch.zip)
 - **What it does:** Replaces *Press Any Button* / *Persona 4 Golden* title text with *Damn that's crazy bro* and the P4G logo with *But Did I ask?* (re-encoded from Vita 4bpp/8bpp swizzled TMX to Switch 32-bit RGBA TMX).
+
+### P4 The Animation Portraits
+- **Original Author:** hellkrai
+- **PC Source:** https://gamebanana.com/mods/34010
+- **Vita Port:** https://github.com/ARandomGuy231/p4gvitamodports
+- **Type:** RomFS / `data_e.cpk` overlay (`battle/panel/btlpanel.bin`, `battle/panel/btlpnlop.bin`, `camp/party/party.bin`)
+- **Download:** [`Textures/P4 Animation Portraits/p4g-p4a-portraits-switch.zip`](Textures/P4%20Animation%20Portraits/p4g-p4a-portraits-switch.zip)
+- **What it does:** Replaces the party member battle and camp portraits with artwork from *Persona 4 The Animation* (upscaled 128×128 → 256×256 and re-encoded into Switch TMX0 in place).
+
